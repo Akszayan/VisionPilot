@@ -1,0 +1,8 @@
+PySide6>=6.5.0
+opencv-python>=4.8.0
+torch>=2.0.0
+transformers>=4.45.0
+qwen-vl-utils>=0.0.14
+bitsandbytes>=0.42.0
+accelerate>=0.26.0
+pillow>=10.0.0
