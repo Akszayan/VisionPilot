@@ -2,6 +2,15 @@
 
 VisionPilot is a premium, production-grade perception-action workstation that combines real-time **YOLOv8** object detection with **Qwen2.5-VL** visual language modeling (VLM) reasoning. It constructs a structured, persistent semantic memory of the physical environment, tracks state transitions, and displays detailed scene insights in a modern dark-themed dashboard.
 
+## 🔬 Edge Computing, Telemetry & VLM Experimentation
+
+VisionPilot is designed as an experimental workstation to measure, profile, and evaluate the feasibility of running Visual Language Models (VLMs) on resource-constrained edge computing devices for physical AI.
+
+Running large-scale visual models at the edge introduces substantial latency challenges (often several seconds per reasoning step). This project serves as a telemetry platform to:
+- **Profile VLM Overhead**: Capture the exact millisecond breakdown of VLM inference stages (image prep, token generation, model decoding, and JSON repair latencies).
+- **Evaluate Semantic Utility**: Analyze whether the high semantic reasoning capability of VLMs (detecting posture transitions, human-object actions, and spatial relations) is genuinely helpful and worth the computational tradeoff compared to lightweight, bounding-box-only object detection (YOLO).
+- **Optimize Edge Performance**: Experiment with token constraints, model quantization (e.g. 4-bit vs fp16), and prompt structure to optimize edge throughput for real-time physical AI agents.
+
 ---
 
 ## 🌟 Key Features
