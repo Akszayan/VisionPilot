@@ -1,6 +1,6 @@
 # VisionPilot
 
-VisionPilot is a premium, production-grade perception-action workstation that combines real-time **YOLOv8** object detection with **Qwen2.5-VL** visual language modeling (VLM) reasoning. It constructs a structured, persistent semantic memory of the physical environment, tracks state transitions, and displays detailed scene insights in a modern dark-themed dashboard.
+VisionPilot is a expreimental, perception-action workstation that combines real-time **YOLOv8** object detection with **Qwen2.5-VL** visual language modeling (VLM) reasoning. It constructs a structured, persistent semantic memory of the physical environment, tracks state transitions, and displays detailed scene insights in a modern dark-themed dashboard.
 
 ## 🔬 Edge Computing, Telemetry & VLM Experimentation
 
